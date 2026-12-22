@@ -1,7 +1,8 @@
-**[[Pulse Workspace|Home]]**
+**[[Pulse Chat|Home]]**
 
 - [[功能介紹]]
 - [[本機執行]]
 - [[系統架構]]
+- [[Design System]]
 - [[測試與開發流程]]
 - [[常見問題]]

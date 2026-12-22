@@ -1,4 +1,6 @@
-# Pulse Workspace
+<img src="https://raw.githubusercontent.com/viccjiang/websocket_chat_room/main/public/logo.svg" width="72" alt="Pulse Chat logo">
+
+# Pulse Chat
 
 免註冊的即時聊天室。輸入暱稱就能加入，訊息會立刻傳給所有在線的人，伺服器不保存聊天紀錄。
 
@@ -19,8 +21,11 @@
 | [[功能介紹]] | 可以做什麼、遇到提示時代表什麼 |
 | [[本機執行]] | 在自己的電腦啟動專案 |
 | [[系統架構]] | 訊息怎麼流動、程式怎麼分工 |
+| [[Design System]] | logo、顏色、字級與元件的規則 |
 | [[測試與開發流程]] | 怎麼測試、改動怎麼上線 |
 | [[常見問題]] | 隱私、暱稱、連線問題 |
+
+各版本的更新內容請看 [Releases](https://github.com/viccjiang/websocket_chat_room/releases)。
 
 ## 使用技術
 
